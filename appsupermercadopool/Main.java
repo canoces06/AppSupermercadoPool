@@ -16,6 +16,7 @@ public class Main {
         Producto producto4 = new Producto("Queso", 3.0, 1);
 
         // a diferencia del otro ejercicio, aquí creo una lista de clientes para recorrerla
+        //además, no necesito crear los hilos(cajeras) manualmente, sino que el pool se encarga de eso, asignando a cada cliente una
 
 
         Cliente cliente1 = new Cliente(25, "Camilo");
